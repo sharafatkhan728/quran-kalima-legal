@@ -1,93 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Quran Kalima</title>
-  <style>
-    body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
-    h1 { color: #1B4332; }
-    h2 { color: #1B4332; font-size: 18px; margin-top: 28px; }
-    a { color: #1B4332; }
-    .updated { color: #888; font-size: 13px; }
-    footer { margin-top: 50px; font-size: 12px; color: #999; text-align: center; }
-    nav { margin-bottom: 20px; font-size: 14px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Quran Kalima</title>
+<style>
+  :root { color-scheme: light; --bg:#F5F0E8; --card:#ffffff; --text:#2b2b2b; --head:#1B4332; --muted:#777; --gold:#D4AF37; --line:#e8e0cf; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --bg:#0A1628; --card:#111f35; --text:#d8dee9; --head:#e9d48a; --muted:#93a0b5; --line:#22344f; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; overflow-wrap:anywhere; }
+  header { text-align:center; padding:48px 20px 70px; color:#fff; background:linear-gradient(120deg,#1B4332,#2D6A4F,#14532d,#1B4332); background-size:300% 300%; animation:flow 12s ease infinite; }
+  header h1 { margin:8px 0 4px; font-size:clamp(24px,6vw,36px); line-height:1.3; }
+  header p { margin:0; color:#f1e3a8; font-size:14px; }
+  .logo { font-size:44px; display:inline-block; animation:float 3.5s ease-in-out infinite; }
+  nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; max-width:760px; margin:-26px auto 0; padding:0 14px; }
+  nav a { background:var(--card); color:var(--head); text-decoration:none; font-size:13px; font-weight:600; padding:9px 14px; border-radius:30px; border:1px solid var(--line); box-shadow:0 4px 14px rgba(0,0,0,.12); transition:transform .2s, background .2s; }
+  nav a:hover, nav a.on { background:var(--gold); color:#1B4332; transform:translateY(-3px); }
+  main { max-width:760px; margin:0 auto; padding:22px 14px 10px; }
+  section { background:var(--card); border:1px solid var(--line); border-left:5px solid var(--gold); border-radius:16px; padding:6px 20px 14px; margin:16px 0; box-shadow:0 6px 18px rgba(0,0,0,.06); animation:rise .7s ease both; transition:transform .25s, box-shadow .25s; }
+  section:hover { transform:translateY(-4px); box-shadow:0 12px 28px rgba(0,0,0,.14); }
+  h2 { color:var(--head); font-size:18px; margin:14px 0 8px; }
+  ul { padding-left:18px; margin:8px 0; }
+  li { margin-bottom:9px; }
+  li::marker { color:var(--gold); }
+  a { color:var(--head); }
+  footer { text-align:center; font-size:12px; color:var(--muted); padding:20px 14px 36px; }
+  @keyframes flow { 0%,100% { background-position:0% 50%; } 50% { background-position:100% 50%; } }
+  @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+  @keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } html { scroll-behavior:auto; } }
+</style>
 </head>
 <body>
-  <nav>
-    <a href="privacy.html">Privacy Policy</a> ·
-    <a href="terms.html">Terms of Service</a> ·
-    <a href="delete-account.html">Account Deletion</a> ·
-    <a href="support.html">Support</a> ·
-    <a href="about.html">About</a>
-  </nav>
 
+<header>
+  <span class="logo">📖</span>
   <h1>Quran Kalima — Privacy Policy</h1>
-  <p class="updated">Last updated: December 2026</p>
+  <p>Last updated: December 2026</p>
+</header>
 
+<nav>
+  <a class="on" href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="delete-account.html">Account Deletion</a>
+  <a href="support.html">Support</a>
+  <a href="about.html">About</a>
+</nav>
+
+<main>
+<section>
   <p>Quran Kalima ("the App") is a Quran vocabulary learning app. This policy explains what information the App collects, how it is used, and the choices available to you.</p>
+</section>
 
-  <h2>Information We Collect</h2>
+<section>
+  <h2>🗂️ Information We Collect</h2>
   <ul>
-    <li><strong>Account information:</strong> if you sign in, we store your name, email address, and profile photo (if provided by your sign-in method) via Firebase Authentication.</li>
-    <li><strong>Learning progress:</strong> which words you have marked known, your flashcard review history, reading position, bookmarks, personal ayah notes, word clues, favourite surahs, Namaz items you marked as memorised, and daily learning statistics. This is stored on your device and, if you sign in, backed up to your own Google Drive in a hidden app folder that only this App can access.</li>
-    <li><strong>Profile settings:</strong> if you sign in, settings such as your display name, gender (if you choose to set it), daily word goal and your Custom Cards selection may be stored in your cloud profile (Firebase Firestore).</li>
-    <li><strong>Community profile (optional):</strong> if you set up the leaderboard, your display name, avatar emoji, country, city, points, known-word count, progress percentage and streak are stored in Firebase Firestore and are visible to other signed-in users of the App, according to the visibility options you choose. Friend connections, friend requests and group memberships are also stored. You can remove all of this by deleting your account.</li>
-    <li><strong>Crash and diagnostic data:</strong> technical details (such as device model, operating system version, app version, the screen you were last on, sync status and error information) are sent to Firebase Crashlytics, and a diagnostic snapshot is stored in your cloud profile if you are signed in, to help us fix bugs. Crash reports may be tagged with your account ID.</li>
-    <li><strong>Usage analytics:</strong> anonymous, aggregated information about which screens and features are used, via Firebase Analytics.</li>
-    <li><strong>Feedback:</strong> when you send feedback, the App opens your email app with a message that includes your app version and device model. If you choose to add a screenshot, the App uses your camera or gallery only for that purpose and attaches the image to the email draft. Nothing is sent unless you press Send in your email app; the App itself does not upload it to any server.</li>
+    <li><strong>Account information:</strong> if you sign in, we store your name, email address and profile photo (if provided by your sign-in method) via Firebase Authentication.</li>
+    <li><strong>Learning progress:</strong> known words, flashcard review history, reading position, bookmarks, personal ayah notes, word clues, favourite surahs, Namaz items marked as memorised and daily learning statistics. This is stored on your device and, if you sign in, backed up to your own Google Drive in a hidden app folder.</li>
+    <li><strong>Profile settings and Custom Cards:</strong> if you sign in, your display name, gender (if you choose to set it), daily word goal and Custom Cards selection and progress may be stored in your cloud profile (Firebase Firestore).</li>
+    <li><strong>Community profile (optional):</strong> if you set up the leaderboard, your display name, avatar emoji, country, city, friend code, points (including weekly points), known-word count, progress percentage, streak and Namaz learning count are stored in Firebase Firestore. They are visible to other signed-in users according to the visibility options you choose. Friend connections, friend requests and group memberships are also stored.</li>
+    <li><strong>Crash and diagnostic data:</strong> device model, operating system version, app version, last screen, sync status and error information are sent to Firebase Crashlytics to help us fix bugs. Crash reports may be tagged with your account ID. If an older version of the App stored a diagnostic snapshot in your cloud profile, it is removed when you delete your account.</li>
+    <li><strong>Usage analytics:</strong> information about which screens and features are used (for example, which surah is opened), via Firebase Analytics. It is not used for advertising.</li>
+    <li><strong>Feedback:</strong> the App opens your email app with a message that includes your app version and device model. If you choose to add a screenshot, it is attached to the draft. Nothing is sent unless you press Send; the App itself does not upload it to any server.</li>
   </ul>
+</section>
 
-  <h2>Information We Do NOT Collect</h2>
+<section>
+  <h2>🛡️ Information We Do NOT Collect</h2>
   <ul>
     <li>We do not sell your personal data to third parties for advertising.</li>
-    <li>We do not access your contacts. We do not read your files or photos except an image you choose yourself for the feedback form.</li>
-    <li>We do not collect or store your payment details. Donations are made outside the App (see "Donations" below).</li>
+    <li>We do not access your contacts, GPS location or advertising ID.</li>
+    <li>We do not read your files or photos except an image you choose yourself for feedback.</li>
+    <li>We do not collect or store your payment details.</li>
   </ul>
+</section>
 
-  <h2>How Your Information Is Used</h2>
-  <p>Your data is used solely to provide the App's core features: tracking vocabulary progress, showing your reading position, scheduling review reminders, backing up and restoring your progress across devices you sign into, home-screen widgets, and (if you opt in) showing the leaderboard, friends and groups.</p>
+<section>
+  <h2>⚙️ How Your Information Is Used</h2>
+  <p>Your data is used to provide the App's features: tracking vocabulary progress, showing your reading position, scheduling review reminders, backing up and restoring your progress, home-screen widgets and (if you opt in) the leaderboard, friends and groups. Crash and usage data are used to fix bugs and improve the App.</p>
+</section>
 
-  <h2>Data Storage &amp; Security</h2>
-  <p>Most data is stored locally on your device. If you sign in, a backup copy of your progress is stored in a hidden app folder in your own Google Drive (the App only requests the limited "app data" permission, so it cannot see your other Drive files). Profile and community data is stored in Firebase Firestore, protected by Google's standard security infrastructure and access rules. Your learning progress is accessible only to your own account. Community profile data (see above) is visible to other signed-in users of the App.</p>
-  <p>Quran recitation audio is streamed from everyayah.com, and word-by-word audio from the Quran.com audio servers, so those services can see your IP address when audio plays.</p>
+<section>
+  <h2>🔒 Data Storage &amp; Security</h2>
+  <p>Most data is stored locally on your device. If you sign in, a backup of your progress is stored in a hidden app folder in your own Google Drive (the App only requests the limited "app data" permission, so it cannot see your other Drive files). Profile and community data is stored in Firebase Firestore, protected by Google's security infrastructure and access rules. Your learning progress is accessible only to your own account.</p>
+  <p>Quran recitation audio is streamed from everyayah.com and word-by-word audio from Quran.com audio servers, so those services can see your IP address when audio plays.</p>
+</section>
 
-  <h2>Notifications and Widgets</h2>
-  <p>The App may send local reminder notifications generated on your device from your own usage data, not from a remote server. Home-screen widgets also show data stored on your device. You can disable notifications anytime from your device's notification settings.</p>
+<section>
+  <h2>🔔 Notifications and Widgets</h2>
+  <p>Reminder notifications are generated on your device from your own usage data, not from a remote server. Home-screen widgets show data stored on your device. You can disable notifications anytime in your device settings.</p>
+</section>
 
-  <h2>Donations</h2>
-  <p>The App may offer an optional way to support its development through UPI (India) or Wise (international). Donations are made outside the App, in your UPI app or on the Wise page, and are governed by those services' own terms and privacy policies. The App does not receive or store your payment details.</p>
+<section>
+  <h2>🤲 Donations</h2>
+  <p>The App may offer an optional way to support its development through UPI (India) or Wise (international). Donations are made outside the App and are governed by those services' own terms and privacy policies. The App does not receive or store your payment details.</p>
+</section>
 
-  <h2>Content Credits</h2>
-  <p>Urdu translation: Tafheem-ul-Quran by Sayyid Abul Ala Maududi, used with the permission of the rights holder. Translation text sourced via Quran Foundation (quran.com).</p>
+<section>
+  <h2>📚 Content Credits</h2>
+  <p>Urdu translation: Tafheem-ul-Quran by Sayyid Abul Ala Maududi, used with the permission of the rights holder. English translation: Saheeh International. Hindi translation: Maulana Azizul Haque al-Umari. Translation text sourced via Quran Foundation (quran.com). Arabic text (Uthmani and Indo-Pak): Quran data provided by Quran Foundation. Syntax graphs (irab): Extended Quranic Treebank by Nashir et al. (Mendeley Data, CC BY 4.0), built on the Quranic Arabic Corpus (corpus.quran.com).</p>
+</section>
 
-  <h2>Third-Party Services</h2>
+<section>
+  <h2>🔗 Third-Party Services</h2>
   <ul>
     <li>Firebase (Authentication, Firestore, Crashlytics, Analytics, App Check, Remote Config) — Google LLC</li>
-    <li>Google Drive (hidden app data folder, used for your progress backup) — Google LLC</li>
-    <li>Google Sign-In — Google LLC</li>
+    <li>Google Drive (hidden app data folder, used for your progress backup) and Google Sign-In — Google LLC</li>
+    <li>Google Fonts (some fonts may be downloaded from Google servers) — Google LLC</li>
     <li>everyayah.com and Quran.com audio servers (audio streaming)</li>
-    <li>Wise (optional, for international donations) — Wise Payments Limited</li>
+    <li>Your UPI app or Wise (optional, for donations)</li>
   </ul>
+</section>
 
-  <h2>Your Choices</h2>
+<section>
+  <h2>✅ Your Choices</h2>
   <ul>
-    <li>You can use most App features without signing in — your data then stays only on your device. Drive backup and the Community features need an account.</li>
-    <li>You can delete your account and cloud data anytime from the Profile screen, or via our <a href="delete-account.html">Account Deletion page</a>.</li>
+    <li>You can use most features without signing in. Your learning data then stays on your device, though crash and usage data are still sent. Drive backup and Community features need an account.</li>
+    <li>You can delete your account and cloud data from the Profile screen, via our <a href="delete-account.html">Account Deletion page</a>, or by emailing us.</li>
     <li>You can control who sees you on the leaderboard from the Community settings.</li>
-    <li>You can stop the App's access to your Google Drive backup anytime from your Google Account settings.</li>
+    <li>You can remove the App's access to your Google Drive backup from your Google Account settings.</li>
   </ul>
+</section>
 
-  <h2>Children's Privacy</h2>
+<section>
+  <h2>👨‍👩‍👧 Children's Privacy</h2>
   <p>The App is suitable for general audiences including children, and does not knowingly collect personal information from children beyond what is described above for any user.</p>
+</section>
 
-  <h2>Changes to This Policy</h2>
+<section>
+  <h2>📝 Changes to This Policy</h2>
   <p>We may update this policy from time to time. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+</section>
 
-  <h2>Contact Us</h2>
+<section>
+  <h2>✉️ Contact Us</h2>
   <p>Questions? Email us at <a href="mailto:qurankalima@gmail.com">qurankalima@gmail.com</a></p>
+</section>
+</main>
 
-  <footer>© Quran Kalima</footer>
+<footer>© Quran Kalima</footer>
 </body>
 </html>
